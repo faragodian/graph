@@ -1,2 +1,2 @@
 # graph
-Graficos de funiciones
+Graficos de funciones
